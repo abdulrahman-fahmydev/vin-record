@@ -5424,3 +5424,16 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
   outline-offset: 3px;
   border-radius: 2px;
 }
+
+/* Numerals. The text font's tabular figures are much wider than its
+   proportional ones, which pulled the digits apart ("6 1 %", "96 , 400 km").
+   The page uses the font's normal figures so numbers read as written, the same
+   way in both languages. */
+.vin-section__n,
+.vin-steps__n,
+.vin-condition__n,
+.vin-ui__meta,
+.vin-cause__pct,
+.vin-record__meta {
+  font-variant-numeric: normal;
+}
